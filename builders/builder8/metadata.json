@@ -1,0 +1,6 @@
+{
+  "name": "8. 원본 실사 ↔ 드로잉 상호 변환기",
+  "description": "실사 이미지를 단순 드로잉으로, 혹은 드로잉을 고품질 실사로 변환하는 AI 도구입니다.",
+  "output_type": "custom_ui",
+  "requestFramePermissions": []
+}
