@@ -205,6 +205,7 @@ const prepareContentParts = (imageBase64: string, prompt: string, synthesisImage
     return parts;
 };
 
+// Note: Gemini safety filter is too strict for legitimate fashion imagery - even minor skin exposure causes generation failures. Lowered here for fashion product photos only.
 // Use permissive safety settings to prevent "No response" blocks on fashion/artistic content
 const getPermissiveSafetySettings = () => [
   { category: HarmCategory.HARM_CATEGORY_HARASSMENT, threshold: HarmBlockThreshold.BLOCK_NONE },
