@@ -186,6 +186,7 @@ export const generateTransformedImage = async (
       imageConfig.imageSize = imageSize;
   }
 
+  // Note: Gemini safety filter is too strict for legitimate fashion imagery - even minor skin exposure causes generation failures. Lowered here for fashion product photos only.
   // 🛡️ Safety Settings: 허용 범위 최대화 (패션/예술적 표현 허용)
   const safetySettings = [
     { category: HarmCategory.HARM_CATEGORY_HARASSMENT, threshold: HarmBlockThreshold.BLOCK_NONE },
