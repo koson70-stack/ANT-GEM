@@ -26,6 +26,7 @@ export const MENUS: MenuConfig[] = [
 
 export const ASPECT_RATIOS = ['1:1', '16:9', '9:16', '4:3', '3:4'] as const;
 
+// Note: Gemini safety filter is too strict for legitimate fashion imagery - even minor skin exposure causes generation failures. Lowered here for fashion product photos only.
 // ---------------------------------------------------------------------------
 // SYSTEM PROMPTS (For User Copy)
 // ---------------------------------------------------------------------------
